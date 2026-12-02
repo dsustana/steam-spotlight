@@ -12,7 +12,7 @@ Steam’s store team needs to decide which games to feature on the website’s l
 
 My app answers three questions:
 
-1. **Critic reviews:** What do critics say about the game? An LLM will be used to evaluate the review contents.
+1. **Critic reviews:** What do critics say about the game? An LLM is used to evaluate the review contents.
 2. **Playtime:** How long do users typically spend on each game compared with other games in the same genre?
 3. **Age suitability:** Is the game family-friendly enough to feature to users whose ages have not been verified? Games with a required-age value of 0 will be flagged for further review.
 
@@ -23,19 +23,32 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 ## Built with
 
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- Google Gemini API
 
 ## How to run it
 
-Coming soon
+1. Download 'steam_games (1).csv' from the Steam Spotlight repository.
+2. Rename the file to 'steam_games.csv'.
+3. Upload the file to the 'My Drive' section of your personal Google Drive account.
+4. Open 'steam_spotlight.ipyb' in Google Colab.
+5. In the 'Secrets' menu, add a Google Gemini API key called 'GOOGLE_API_KEY' and enable Notebook access.
+6. Select Runtime -> Run all and authorize access to your Google Drive account if requested.
 
 ## Example output
 
-Coming soon
+Critic quotes for Dota 2
+“A modern multiplayer masterpiece.” 9.5/10 – Destructoid “Once you start to learn its secrets, there’s a wild and exciting variety of play here that’s unmatched, even by its peers.” 9.4/10 – IGN “Dota 2 is possibly the only competitive free-to-play game that is totally uncompromised by its business model.” 90/100 – PC Gamer
+Review summary: Critics praise Dota 2 as a modern multiplayer masterpiece featuring an unmatched variety of play and a completely uncompromised free-to-play business model.
 
 ## AI Use Disclosure
 
-Coming soon
+* **I used AI tools while completing this work:** Yes
+* If yes:
+  * **Tools used (include all):** ChatGPT desktop app, OpenAI Codex, and the Google Gemini API.
+  * **What I asked AI for (1-2 lines):** I asked AI to draft README sections from my proposal, write code for the age check, Gemini review summary, and `GenreGroup` playtime comparison, help check the results, and show me how to correct a GitHub commit message. My notebook uses Gemini to summarize critic quotes, and Codex wrote this disclosure.
+  * **What I added, changed, or fixed in the AI's output (1-2 lines):** The first age-check draft labeled every positive age “Age restriction listed.” I specified that ages 1–16 should count as family friendly and ages above 16 should not, asked for a revision using techniques taught in class, and checked all three outputs in Colab using Dota 2.
+  * **What I designed and wrote entirely myself (1-2 lines):** I wrote the proposal’s question about whether Steam should feature a game to users whose ages are unverified. I chose the age cutoff and the rule that a `required_age` of `0` requires further review. AI helped translate those rules into Python.
+* **I understand every line of code I am submitting:** Yes
 
 ## Author
 
