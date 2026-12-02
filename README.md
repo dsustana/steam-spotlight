@@ -1,5 +1,7 @@
 # Steam Spotlight
 
+[Open the live Steam Spotlight app](https://dsustana-steam-spotlight-app-hjswbc.streamlit.app/)
+
 My app helps Steam’s store team decide which titles it should feature on the website landing page by analyzing the critic reviews, required age, and average playtime hours of each title.
 
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
@@ -45,8 +47,8 @@ Review summary: Critics praise Dota 2 as a modern multiplayer masterpiece featur
 * **I used AI tools while completing this work:** Yes
 * If yes:
   * **Tools used (include all):** ChatGPT desktop app, OpenAI Codex, and the Google Gemini API.
-  * **What I asked AI for (1-2 lines):** I asked AI to draft README sections from my proposal, write code for the age check, Gemini review summary, and `GenreGroup` playtime comparison, help check the results, and show me how to correct a GitHub commit message. My notebook uses Gemini to summarize critic quotes, and Codex wrote this disclosure.
-  * **What I added, changed, or fixed in the AI's output (1-2 lines):** The first age-check draft labeled every positive age “Age restriction listed.” I specified that ages 1–16 should count as family friendly and ages above 16 should not, asked for a revision using techniques taught in class, and checked all three outputs in Colab using Dota 2.
+  * **What I asked AI for (1-2 lines):** I asked AI to draft README sections from my proposal, write code for the age check, Gemini critic-review summary, and genre playtime comparison, and help check the results and correct a GitHub commit message. Codex also provided the Streamlit code and deployment instructions and wrote this disclosure.
+  * **What I added, changed, or fixed in the AI's output (1-2 lines):** I corrected the first age-check draft by specifying that ages 1–16 count as family friendly and ages above 16 do not. I ran all three analyses in Colab, checked the Dota 2 results, and reused the notebook’s `GenreGroup` class in the Streamlit app so visitors can select a Strategy game and see its comparison.
   * **What I designed and wrote entirely myself (1-2 lines):** I wrote the proposal’s question about whether Steam should feature a game to users whose ages are unverified. I chose the age cutoff and the rule that a `required_age` of `0` requires further review. AI helped translate those rules into Python.
 * **I understand every line of code I am submitting:** Yes
 
